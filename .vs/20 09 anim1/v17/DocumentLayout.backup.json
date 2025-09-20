@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|c:\\users\\deysai\\source\\repos\\20 09 anim1\\20 09 anim1\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|solutionrelative:20 09 anim1\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|c:\\users\\deysai\\source\\repos\\20 09 anim1\\20 09 anim1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|solutionrelative:20 09 anim1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|c:\\users\\deysai\\source\\repos\\20 09 anim1\\20 09 anim1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C8AA8C0-6576-4730-9DB5-A8B0E5DAC8C4}|20 09 anim1\\20 09 anim1.csproj|solutionrelative:20 09 anim1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "20 09 anim1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "20 09 anim1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:36:22.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "20 09 anim1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml",
+              "RelativeToolTip": "20 09 anim1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T02:36:24.22Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "20 09 anim1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DeysAI\\source\\repos\\20 09 anim1\\20 09 anim1\\MainWindow.xaml",
+              "RelativeToolTip": "20 09 anim1\\MainWindow.xaml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T03:48:10.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

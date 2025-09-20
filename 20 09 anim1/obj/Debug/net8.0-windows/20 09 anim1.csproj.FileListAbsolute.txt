@@ -1,0 +1,20 @@
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\bin\Debug\net8.0-windows\20 09 anim1.exe
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\bin\Debug\net8.0-windows\20 09 anim1.deps.json
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\bin\Debug\net8.0-windows\20 09 anim1.runtimeconfig.json
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\bin\Debug\net8.0-windows\20 09 anim1.dll
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\bin\Debug\net8.0-windows\20 09 anim1.pdb
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1_MarkupCompile.cache
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1_MarkupCompile.lref
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.g.resources
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.AssemblyInfoInputs.cache
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.AssemblyInfo.cs
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.csproj.CoreCompileInputs.cache
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.dll
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\refint\20 09 anim1.dll
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.pdb
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\20 09 anim1.genruntimeconfig.cache
+C:\Users\DeysAI\source\repos\20 09 anim1\20 09 anim1\obj\Debug\net8.0-windows\ref\20 09 anim1.dll
